@@ -2,7 +2,7 @@
 
 ## Edit
 
-설명 | 단축키
+설명       |  단축키
 --------- | ---------
 단어 사이로 커서 움직이기			| ctrl + →, ctrl + ←
 마지막 Edit 하던거로 돌아가기		| ctrl + shift + backspace
