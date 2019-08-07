@@ -11,6 +11,7 @@
 커서 라인 문장 지우기	       	| ctrl + Y | 동일
 커서 밑으로 라인 만들기	        | shift + enter | 동일
 되돌리기 | ctrl + Z | 동일
+여러번 ctrl+c 후 붙여넣기 선택 | ctrl + shift + V |  
 
 ## 코드 탐색
 설명       |  Windows  | macOS
