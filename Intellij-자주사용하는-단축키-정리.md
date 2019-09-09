@@ -4,15 +4,22 @@
 ## 커서 
 설명       |  Windows  | macOS
 --------- | --------- | ---------
-단어 사이로 커서 움직이기 | ctrl + → 혹은 ← | 동일
-단어 선택 늘리기	            | ctrl + W | 동일
-단어 선택 줄이기	            | ctrl + shift + W | 동일
-커서 라인 문장 복사하기	       	| ctrl + D | 동일
-커서 라인 문장 지우기	       	| ctrl + Y | 동일
+단어 사이로 커서 움직이기 | ctrl + → 혹은 ← | alt + → 혹은 ←
+줄 맨 앞 맨 끝 이등 | 모름 | command + → 혹은 ←
+단어 선택 늘리기	            | ctrl + W | command + W
+단어 선택 줄이기	            | ctrl + shift + W | command + shift + W
+커서 라인 문장 복사하기	       	| ctrl + D | command + D
+커서 라인 문장 지우기	       	| ctrl + Y | command + Y
 커서 밑으로 라인 만들기	        | shift + enter | 동일
-되돌리기 | ctrl + Z | 동일
-여러번 ctrl+c 후 붙여넣기 선택 | ctrl + shift + V | 동일
-/**/ 주석 | ctrl + shift + / | 동일
+되돌리기 | ctrl + Z | command + Z
+여러번 ctrl+c 후 붙여넣기 선택 | ctrl + shift + V | command + shift + V
+/**/ 주석 | ctrl + shift + / | command + shift + /
+다음 메서드 | 모름 | ctrl + ↓
+이전 메서드 | 모름 | ctrl + ↑
+해당 라인으로 이동 | 모름 | command + G
+커서 라인 이동 | 모름 | shit + alt + ↓ 혹은 ↑
+문서 맨 위 이동 | 모름 | fn + ↑
+문서 맨 아래 이동 | 모름 | fn + ↓
 
 ## 코드 탐색
 설명       |  Windows  | macOS
@@ -28,7 +35,7 @@ acejump(third party) 	            | ctrl + ; | 동일
 소스를 메서드로 추출	        | ctrl + alt + M | 동일
 소스를 변수로 추출           | ctrl + alt + V | 동일
 소스를 멤버변수(필드)로 추출   | ctrl + alt + F | 동일
-test 메서드 만들기(해당 메서드 이름에 커서 위치)	        | ctrl + shift + T | 동일
+test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	        | ctrl + shift + T | command + shift + T
 
 ## 인텔리J
 설명       |  Windows  | macOS
