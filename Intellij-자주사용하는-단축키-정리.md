@@ -5,7 +5,7 @@
 설명       |  Windows  | macOS
 --------- | --------- | ---------
 단어 사이로 커서 움직이기 | ctrl + → 혹은 ← | alt + → 혹은 ←
-줄 맨 앞 맨 끝 이등 | 모름 | command + → 혹은 ←
+줄 맨 앞 맨 끝 이등 | home / end | command + → 혹은 ←
 단어 선택 늘리기	            | ctrl + W | command + W
 단어 선택 줄이기	            | ctrl + shift + W | command + shift + W
 커서 라인 문장 복사하기	       	| ctrl + D | command + D
@@ -14,10 +14,10 @@
 되돌리기 | ctrl + Z | command + Z
 여러번 ctrl+c 후 붙여넣기 선택 | ctrl + shift + V | command + shift + V
 /**/ 주석 | ctrl + shift + / | command + shift + /
-다음 메서드 | 모름 | ctrl + ↓
-이전 메서드 | 모름 | ctrl + ↑
-해당 라인으로 이동 | 모름 | command + G
-커서 라인 이동 | 모름 | shit + alt + ↓ 혹은 ↑
+다음 메서드 | alt + ↓ | ctrl + ↓
+이전 메서드 | alt + ↑ | ctrl + ↑
+해당 라인으로 이동 | ctrl + G | command + G
+커서 라인 이동 | 동일 | shit + alt + ↓ 혹은 ↑
 문서 맨 위 이동 | 모름 | fn + ↑
 문서 맨 아래 이동 | 모름 | fn + ↓
 
