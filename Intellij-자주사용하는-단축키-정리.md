@@ -43,3 +43,8 @@ test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	       
 액션 활용	                | ctrl + shift + a | 동일
 Edit 화면만 나오고 나머지 숨기기	| ctrl + shift + F12 | 동일
 preference | ctrl + shift + S | command + ,
+
+## 플러그인
+설명 | Windows | macOS | 플러그인
+인텔리J 창 옮겨다니기 | ctrl + alt + [ 혹은 ] | command + alt + [ 혹은 ] | Tab Shifter
+특정 문자열로 이동 | ctrl + ; 후 원하는 문자열에 포함된 알파벳 | 동일 | Acejump
