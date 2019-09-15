@@ -22,6 +22,12 @@
 해당 라인으로 이동 | command + G | ctrl + G
 되돌리기 | command + Z | ctrl + Z
 
+## 윈도우
+설명       |   macOS   |  Windows
+--------- | --------- | ---------
+탭 닫기 | command + F4 | 모름
+탭 이동 | ctrl + → 혹은 ← | 모름
+
 ## 코드 탐색
 설명       |  Windows  | macOS
 --------- | --------- | ---------
