@@ -9,7 +9,7 @@
 줄 맨 앞 맨 끝 이등 | cmd(⌘) + → 혹은 ← | home / end
 다음 메서드 | alt(⌥) + ↓ | alt + ↓
 이전 메서드 | alt(⌥) + ↑ | alt + ↑
-커서 라인 이동 | shit + alt(⌥) + ↓ 혹은 ↑ | shit + alt + ↓ 혹은 ↑
+커서 문자열 이동 | shit + alt(⌥) + ↓ 혹은 ↑ | shit + alt + ↓ 혹은 ↑
 문서 맨 위 이동   | fn + ↑ | 모름
 문서 맨 아래 이동 | fn + ↓ | 모름 
 단어 선택 늘리기  | cmd(⌘) + W | ctrl + W 
@@ -17,6 +17,7 @@
 커서 라인 문장 복사하기	       	| cmd(⌘) + D | ctrl + D
 커서 라인 문장 지우기	       	| cmd(⌘) + Y | ctrl + Y
 커서 밑으로 라인 만들기	        | shift + enter | shift + enter
+선택영역 대소문자변경 | cmd(⌘) + shift + U | ctrl + shift + U
 여러번 ctrl+c 후 붙여넣기 선택 | cmd(⌘) + shift + V | ctrl + shift + V
 /**/ 주석 | cmd(⌘) + shift + / | ctrl + shift + /
 해당 라인으로 이동 | cmd(⌘) + G | ctrl + G
@@ -27,6 +28,7 @@
 --------- | --------- | ---------
 탭 닫기 | cmd(⌘) + F4 | 모름
 탭 이동 | ctrl(^) + → 혹은 ← | 모름
+Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + shift + F12 
 
 ## 코드 탐색
 설명       | macOS     |  Windows  
@@ -49,7 +51,6 @@ test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | 
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 액션 활용	              | cmd(⌘) + shift + a  | ctrl + shift + a 
-Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + shift + F12 
 preference | cmd(⌘) + , | ctrl + shift + S 
 
 ## 플러그인
