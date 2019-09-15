@@ -1,26 +1,26 @@
-* 해당키에는 커스텀으로 변경한 키가 있습니다.
+* 해당키에는 커스텀으로 변경한 키가 있습니다.  
 ※ 단축키에 대문자 알파벳은 보기 편하기 위해서 표기하였습니다.   
 대문자로 표기만 하였을 뿐 해당 대문자가 shift + 소문자가 아닙니다.
 
 ## 커서 
-설명       |  Windows  | macOS
+설명       |   macOS   |  Windows
 --------- | --------- | ---------
-단어 사이로 커서 움직이기 | ctrl + → 혹은 ← | alt + → 혹은 ←
-줄 맨 앞 맨 끝 이등 | home / end | command + → 혹은 ←
+단어 사이로 커서 움직이기 | alt + → 혹은 ← | ctrl + → 혹은 ←
+줄 맨 앞 맨 끝 이등 | command + → 혹은 ← | home / end
 다음 메서드 | alt + ↓ | alt + ↓
 이전 메서드 | alt + ↑ | alt + ↑
 커서 라인 이동 | shit + alt + ↓ 혹은 ↑ | shit + alt + ↓ 혹은 ↑
-문서 맨 위 이동 | 모름 | fn + ↑
-문서 맨 아래 이동 | 모름 | fn + ↓
-단어 선택 늘리기	            | ctrl + W | command + W
-단어 선택 줄이기	            | ctrl + shift + W | command + shift + W
-커서 라인 문장 복사하기	       	| ctrl + D | command + D
-커서 라인 문장 지우기	       	| ctrl + Y | command + Y
+문서 맨 위 이동   | fn + ↑ | 모름
+문서 맨 아래 이동 | fn + ↓ | 모름 
+단어 선택 늘리기  | command + W | ctrl + W 
+단어 선택 줄이기	| command + shift + W | ctrl + shift + W 
+커서 라인 문장 복사하기	       	| command + D | ctrl + D
+커서 라인 문장 지우기	       	| command + Y | ctrl + Y
 커서 밑으로 라인 만들기	        | shift + enter | shift + enter
-여러번 ctrl+c 후 붙여넣기 선택 | ctrl + shift + V | command + shift + V
-/**/ 주석 | ctrl + shift + / | command + shift + /
-해당 라인으로 이동 | ctrl + G | command + G
-되돌리기 | ctrl + Z | command + Z
+여러번 ctrl+c 후 붙여넣기 선택 | command + shift + V | ctrl + shift + V
+/**/ 주석 | command + shift + / | ctrl + shift + /
+해당 라인으로 이동 | command + G | ctrl + G
+되돌리기 | command + Z | ctrl + Z
 
 ## 코드 탐색
 설명       |  Windows  | macOS
