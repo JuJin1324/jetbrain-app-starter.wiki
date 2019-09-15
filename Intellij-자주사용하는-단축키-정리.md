@@ -5,11 +5,11 @@
 ## 커서 
 설명       |   macOS   |  Windows
 --------- | --------- | ---------
-단어 사이로 커서 움직이기 | alt + → 혹은 ← | ctrl + → 혹은 ←
+단어 사이로 커서 움직이기 | alt(⌥) + → 혹은 ← | ctrl + → 혹은 ←
 줄 맨 앞 맨 끝 이등 | cmd(⌘) + → 혹은 ← | home / end
-다음 메서드 | alt + ↓ | alt + ↓
-이전 메서드 | alt + ↑ | alt + ↑
-커서 라인 이동 | shit + alt + ↓ 혹은 ↑ | shit + alt + ↓ 혹은 ↑
+다음 메서드 | alt(⌥) + ↓ | alt + ↓
+이전 메서드 | alt(⌥) + ↑ | alt + ↑
+커서 라인 이동 | shit + alt(⌥) + ↓ 혹은 ↑ | shit + alt + ↓ 혹은 ↑
 문서 맨 위 이동   | fn + ↑ | 모름
 문서 맨 아래 이동 | fn + ↓ | 모름 
 단어 선택 늘리기  | cmd(⌘) + W | ctrl + W 
@@ -36,14 +36,14 @@
 acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ; 
 
 ## 리펙토링
-설명       |  Windows  | macOS
+설명       | macOS     |  Windows  
 --------- | --------- | ---------
-리펙토링 메뉴	            | ctrl + alt + shift + t | cmd(⌘) + alt + shift + t
-소스를 메서드로 추출	        | ctrl + alt + M | cmd(⌘) + alt + M
-소스를 변수로 추출           | ctrl + alt + V | cmd(⌘) + alt + V
-소스를 멤버변수(필드)로 추출   | ctrl + alt + F | cmd(⌘) + alt + F
-감싸기 코드 생성(if/foreach/for/try catch등) | 모름 | cmd(⌘) + alt + T
-test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	        | ctrl + shift + T | cmd(⌘) + shift + T
+리펙토링 메뉴	       | cmd(⌘) + alt(⌥) + shift + t     | ctrl + alt + shift + t 
+소스를 메서드로 추출	       | cmd(⌘) + alt(⌥) + M | ctrl + alt + M 
+소스를 변수로 추출          | cmd(⌘) + alt(⌥) + V | ctrl + alt + V 
+소스를 멤버변수(필드)로 추출   | cmd(⌘) + alt(⌥) + F | ctrl + alt + F 
+감싸기 코드 생성(if/foreach/for/try catch등) | cmd(⌘) + alt(⌥) + T | 모름 
+test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | cmd(⌘) + shift + T   | ctrl + shift + T 
 
 ## 인텔리J
 설명       | macOS     |  Windows  
