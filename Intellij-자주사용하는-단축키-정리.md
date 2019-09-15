@@ -26,7 +26,7 @@
 설명       |   macOS   |  Windows
 --------- | --------- | ---------
 탭 닫기 | cmd(⌘) + F4 | 모름
-탭 이동 | ctrl + → 혹은 ← | 모름
+탭 이동 | ctrl(^) + → 혹은 ← | 모름
 
 ## 코드 탐색
 설명       | macOS     |  Windows  
@@ -56,4 +56,4 @@ preference | cmd(⌘) + , | ctrl + shift + S
 설명  | macOS | Windows | 플러그인
 --------- | --------- | --------- | ---------
 인텔리J 창 옮겨다니기 | cmd(⌘) + alt + [ 혹은 ] | ctrl + alt + [ 혹은 ]  | Tab Shifter
-특정 문자열로 이동 | ctrl + ; 후 원하는 문자열에 포함된 알파벳 | 동일 | Acejump
+특정 문자열로 이동 | ctrl(^) + ; 후 원하는 문자열에 포함된 알파벳 | 동일 | Acejump
