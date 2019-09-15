@@ -16,7 +16,7 @@
 단어 선택 줄이기	            | ctrl + shift + W | command + shift + W
 커서 라인 문장 복사하기	       	| ctrl + D | command + D
 커서 라인 문장 지우기	       	| ctrl + Y | command + Y
-커서 밑으로 라인 만들기	        | shift + enter | 동일
+커서 밑으로 라인 만들기	        | shift + enter | shift + enter
 여러번 ctrl+c 후 붙여넣기 선택 | ctrl + shift + V | command + shift + V
 /**/ 주석 | ctrl + shift + / | command + shift + /
 해당 라인으로 이동 | ctrl + G | command + G
