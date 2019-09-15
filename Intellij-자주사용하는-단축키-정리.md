@@ -14,8 +14,8 @@
 되돌리기 | ctrl + Z | command + Z
 여러번 ctrl+c 후 붙여넣기 선택 | ctrl + shift + V | command + shift + V
 /**/ 주석 | ctrl + shift + / | command + shift + /
-다음 메서드 | alt + ↓ | ctrl + ↓
-이전 메서드 | alt + ↑ | ctrl + ↑
+다음 메서드 | alt + ↓ | alt + ↓
+이전 메서드 | alt + ↑ | alt + ↑
 해당 라인으로 이동 | ctrl + G | command + G
 커서 라인 이동 | 동일 | shit + alt + ↓ 혹은 ↑
 문서 맨 위 이동 | 모름 | fn + ↑
