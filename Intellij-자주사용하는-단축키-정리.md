@@ -9,7 +9,7 @@
 줄 맨 앞 맨 끝 이등 | home / end | command + → 혹은 ←
 다음 메서드 | alt + ↓ | alt + ↓
 이전 메서드 | alt + ↑ | alt + ↑
-커서 라인 이동 | 동일 | shit + alt + ↓ 혹은 ↑
+커서 라인 이동 | shit + alt + ↓ 혹은 ↑ | shit + alt + ↓ 혹은 ↑
 문서 맨 위 이동 | 모름 | fn + ↑
 문서 맨 아래 이동 | 모름 | fn + ↓
 단어 선택 늘리기	            | ctrl + W | command + W
@@ -25,9 +25,9 @@
 ## 코드 탐색
 설명       |  Windows  | macOS
 --------- | --------- | ---------
-마지막 Edit 하던거로 돌아가기		| ctrl + shift + backspace | 동일
-최근 수정한 파일 목록	        | ctrl + e | 동일
-acejump(third party) 	            | ctrl + ; | 동일
+마지막 Edit 하던거로 돌아가기		| ctrl + shift + backspace | command + shift + delete
+최근 수정한 파일 목록	        | ctrl + E | command + E
+acejump(third party) 	            | ctrl + ; | command + ;
 
 ## 리펙토링
 설명       |  Windows  | macOS
