@@ -40,10 +40,11 @@ acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ;
 ## 리펙토링
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
-리펙토링 메뉴	       | cmd(⌘) + alt(⌥) + shift + t     | ctrl + alt + shift + t 
+리펙토링 메뉴	       | cmd(⌘) + alt(⌥) + shift + T     | ctrl + alt + shift + T 
 소스를 메서드로 추출	       | cmd(⌘) + alt(⌥) + M | ctrl + alt + M 
 소스를 변수로 추출          | cmd(⌘) + alt(⌥) + V | ctrl + alt + V 
 소스를 멤버변수(필드)로 추출   | cmd(⌘) + alt(⌥) + F | ctrl + alt + F 
+변수 메서드 파라미터로 추출 | cmd(⌘) + alt(⌥) + P | ctrl + alt + P
 감싸기 코드 생성(if/foreach/for/try catch등) | cmd(⌘) + alt(⌥) + T | 모름 
 test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | cmd(⌘) + shift + T   | ctrl + shift + T 
 
