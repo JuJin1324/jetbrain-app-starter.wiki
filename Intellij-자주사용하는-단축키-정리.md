@@ -48,6 +48,16 @@ acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ;
 감싸기 코드 생성(if/foreach/for/try catch등) | cmd(⌘) + alt(⌥) + T | 모름 
 test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | cmd(⌘) + shift + T   | ctrl + shift + T 
 
+## Run/Debug
+설명       | macOS     |  Windows  
+--------- | --------- | ---------
+Run 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F10 | ctrl + shift + F10
+Run 마지막으로 Run한 main | cmd(⌘) + F10 | 모름
+Stop | cmd(⌘) + F2 | 모름
+Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | 모름
+Debug 마지막으로 Run한 main | cmd(⌘) + F9 | 모름
+
+
 ## 인텔리J
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
