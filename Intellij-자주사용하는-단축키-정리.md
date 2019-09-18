@@ -2,7 +2,7 @@
 ※ 단축키에 대문자 알파벳은 보기 편하기 위해서 표기하였습니다.   
 대문자로 표기만 하였을 뿐 해당 대문자가 shift + 소문자가 아닙니다.
 
-## 커서 
+### 커서 
 설명       |   macOS   |  Windows
 --------- | --------- | ---------
 단어 사이로 커서 움직이기 | alt(⌥) + → 혹은 ← | ctrl + → 혹은 ←
@@ -23,21 +23,21 @@
 해당 라인으로 이동 | cmd(⌘) + G | ctrl + G
 되돌리기 | cmd(⌘) + Z | ctrl + Z
 
-## 윈도우
+### 윈도우
 설명       |   macOS   |  Windows
 --------- | --------- | ---------
 탭 닫기 | cmd(⌘) + F4 | 모름
 탭 이동 | ctrl(^) + → 혹은 ← | 모름
 Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + shift + F12 
 
-## 코드 탐색
+### 코드 탐색
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 마지막 Edit 하던거로 돌아가기	| cmd(⌘) + shift + delete	| ctrl + shift + backspace 
 최근 수정한 파일 목록	| cmd(⌘) + E        | ctrl + E 
 acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ; 
 
-## 리펙토링
+### 리펙토링
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 리펙토링 메뉴	       | cmd(⌘) + alt(⌥) + shift + T     | ctrl + alt + shift + T 
@@ -48,7 +48,7 @@ acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ;
 감싸기 코드 생성(if/foreach/for/try catch등) | cmd(⌘) + alt(⌥) + T | 모름 
 test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | cmd(⌘) + shift + T   | ctrl + shift + T 
 
-## Run/Debug
+### Run/Debug
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 Run 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F10 | ctrl + shift + F10
@@ -58,13 +58,13 @@ Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | 모름
 Debug 마지막으로 Run한 main | cmd(⌘) + F9 | 모름
 
 
-## 인텔리J
+### 인텔리J
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 액션 활용	              | cmd(⌘) + shift + a  | ctrl + shift + a 
 preference | cmd(⌘) + , | ctrl + shift + S 
 
-## 플러그인
+### 플러그인
 설명  | macOS | Windows | 플러그인
 --------- | --------- | --------- | ---------
 인텔리J 창 옮겨다니기 | cmd(⌘) + alt + [ 혹은 ] | ctrl + alt + [ 혹은 ]  | Tab Shifter
