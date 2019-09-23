@@ -37,6 +37,7 @@ Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + s
 최근 수정한 파일 목록	| cmd(⌘) + E        | ctrl + E 
 acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ; 
 Method Hierarchy | cmd(⌘) + shift + H | 모름
+Find Usages | alt(⌥) + F7 | 모름
 
 
 ### 리펙토링
