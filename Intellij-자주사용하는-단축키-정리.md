@@ -59,8 +59,8 @@ import 최적화 | cmd(⌘) + alt(⌥) + O | ctrl + alt + O
 Run 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F10 | ctrl + shift + F10
 Run 마지막으로 Run한 main | shift + F10 | shift + F10
 Stop | cmd(⌘) + F2 | 모름
-Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | 모름
-Debug 마지막으로 Run한 main | cmd(⌘) + F9 | 모름
+Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | ctrl + shift + F9
+Debug 마지막으로 Run한 main | shift + F9 | shift + F9
 
 ### VCS
 설명       | macOS     |  Windows  
