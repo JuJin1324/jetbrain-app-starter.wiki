@@ -26,7 +26,7 @@
 ### 윈도우
 설명       |   macOS   |  Windows
 --------- | --------- | ---------
-탭 닫기 | cmd(⌘) + F4 | 모름
+탭 닫기 | cmd(⌘) + F4 | ctrl + F4
 탭 이동 | ctrl(^) + → 혹은 ← | 모름
 Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + shift + F12 
 
@@ -36,8 +36,8 @@ Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + s
 마지막 Edit 하던거로 돌아가기	| cmd(⌘) + shift + delete	| ctrl + shift + backspace 
 최근 수정한 파일 목록	| cmd(⌘) + E        | ctrl + E 
 acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ; 
-Method Hierarchy | cmd(⌘) + shift + H | 모름
-Find Usages | alt(⌥) + F7 | 모름
+Method Hierarchy | cmd(⌘) + shift + H | ctrl + shift + H
+Find Usages | alt(⌥) + F7 | alt + F7
 
 
 ### 리펙토링
@@ -48,18 +48,26 @@ Find Usages | alt(⌥) + F7 | 모름
 소스를 변수로 추출          | cmd(⌘) + alt(⌥) + V | ctrl + alt + V 
 소스를 멤버변수(필드)로 추출   | cmd(⌘) + alt(⌥) + F | ctrl + alt + F 
 변수 메서드 파라미터로 추출 | cmd(⌘) + alt(⌥) + P | ctrl + alt + P
-감싸기 코드 생성(if/foreach/for/try catch등) | cmd(⌘) + alt(⌥) + T | 모름 
+감싸기 코드 생성(if/foreach/for/try catch등) | cmd(⌘) + alt(⌥) + T | ctrl + alt + T
 test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | cmd(⌘) + shift + T   | ctrl + shift + T 
+import 최적화 | cmd(⌘) + alt(⌥) + O | ctrl + alt + O
+전체 들여쓰기 재정렬 | cmd(⌘) + alt(⌥) + L | ctrl + alt + L
 
 ### Run/Debug
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 Run 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F10 | ctrl + shift + F10
-Run 마지막으로 Run한 main | cmd(⌘) + F10 | 모름
+Run 마지막으로 Run한 main | shift + F10 | shift + F10
 Stop | cmd(⌘) + F2 | 모름
 Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | 모름
 Debug 마지막으로 Run한 main | cmd(⌘) + F9 | 모름
 
+### VCS
+설명       | macOS     |  Windows  
+--------- | --------- | ---------
+Fetch     |  cmd(⌘) + T | ctrl + T
+Commit    |  cmd(⌘) + K | ctrl + K
+Push      |  cmd(⌘) + shift + K | ctrl + shift + K
 
 ### 인텔리J
 설명       | macOS     |  Windows  
