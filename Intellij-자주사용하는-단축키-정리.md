@@ -36,6 +36,8 @@ Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + s
 마지막 Edit 하던거로 돌아가기	| cmd(⌘) + shift + delete	| ctrl + shift + backspace 
 최근 수정한 파일 목록	| cmd(⌘) + E        | ctrl + E 
 acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ; 
+Method Hierarchy | cmd(⌘) + shift + H | 모름
+
 
 ### 리펙토링
 설명       | macOS     |  Windows  
@@ -63,9 +65,10 @@ Debug 마지막으로 Run한 main | cmd(⌘) + F9 | 모름
 --------- | --------- | ---------
 액션 활용	              | cmd(⌘) + shift + a  | ctrl + shift + a 
 preference | cmd(⌘) + , | ctrl + shift + S 
+reveal in Finder | cmd(⌘) + alt(⌥) + F12 | 모름
 
 ### 플러그인
 설명  | macOS | Windows | 플러그인
 --------- | --------- | --------- | ---------
-인텔리J 창 옮겨다니기 | cmd(⌘) + alt + [ 혹은 ] | ctrl + alt + [ 혹은 ]  | Tab Shifter
+인텔리J 창 옮겨다니기 | cmd(⌘) + alt(⌥) + [ 혹은 ] | ctrl + alt + [ 혹은 ]  | Tab Shifter
 특정 문자열로 이동 | ctrl(^) + ; 후 원하는 문자열에 포함된 알파벳 | 동일 | Acejump
