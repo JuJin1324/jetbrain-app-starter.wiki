@@ -72,7 +72,7 @@ Push      |  cmd(⌘) + shift + K | ctrl + shift + K
 ### 인텔리J
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
-액션 활용	              | cmd(⌘) + shift + a  | ctrl + shift + a 
+액션 활용	              | cmd(⌘) + shift + A  | ctrl + shift + A 
 preference | cmd(⌘) + , | ctrl + shift + S 
 reveal in Finder | cmd(⌘) + alt(⌥) + F12 | 모름
 
