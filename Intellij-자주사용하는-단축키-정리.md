@@ -35,7 +35,6 @@ Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + s
 --------- | --------- | ---------
 마지막 Edit 하던거로 돌아가기	| cmd(⌘) + shift + delete	| ctrl + shift + backspace 
 최근 수정한 파일 목록	| cmd(⌘) + E        | ctrl + E 
-acejump(third party) 	 | cmd(⌘) + ;           | ctrl + ; 
 Method Hierarchy | cmd(⌘) + shift + H | ctrl + shift + H
 Find Usages | alt(⌥) + F7 | alt + F7
 
@@ -73,8 +72,10 @@ Push      |  cmd(⌘) + shift + K | ctrl + shift + K
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 액션 활용	              | cmd(⌘) + shift + A  | ctrl + shift + A 
-preference | cmd(⌘) + , | ctrl + shift + S 
+Preferences | cmd(⌘) + , | ctrl + shift + S 
 reveal in Finder | cmd(⌘) + alt(⌥) + F12 | 모름
+Project Structure | cmd(⌘) + ;           | 모름
+
 
 ### 플러그인
 설명  | macOS | Windows | 플러그인
