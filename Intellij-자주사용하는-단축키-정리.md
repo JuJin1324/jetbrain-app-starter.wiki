@@ -62,6 +62,9 @@ Stop | cmd(⌘) + F2 | 모름
 Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | ctrl + shift + F9
 Debug 마지막으로 Run한 main | shift + F9 | shift + F9
 Debug 목록 | alt(⌥) + shift + F9 | alt + shift + F9
+Step Over | F8 | F8
+Step Out | shift + F8 | shift + F8
+Step Into | F7 | F7
 
 ### VCS
 설명       | macOS     |  Windows  
