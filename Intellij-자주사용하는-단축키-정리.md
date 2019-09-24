@@ -72,6 +72,7 @@ Step Into | F7 | F7
 Fetch     |  cmd(⌘) + T | ctrl + T
 Commit    |  cmd(⌘) + K | ctrl + K
 Push      |  cmd(⌘) + shift + K | ctrl + shift + K
+Pull      |  cmd(⌘) + shift + P | 모름
 
 ### 인텔리J
 설명       | macOS     |  Windows  
