@@ -81,7 +81,9 @@ Pull      |  cmd(⌘) + shift + P | 모름
 Preferences | cmd(⌘) + , | ctrl + shift + S 
 reveal in Finder | cmd(⌘) + alt(⌥) + F12 | 모름
 Project Structure | cmd(⌘) + ;           | 모름
-
+Java Class 생성 | ctrl + N | 모름
+New... | ctrl + alt(⌥) + N | 모름
+Generate | ctrl + enter | 모름
 
 ### 플러그인
 설명  | macOS | Windows | 플러그인
