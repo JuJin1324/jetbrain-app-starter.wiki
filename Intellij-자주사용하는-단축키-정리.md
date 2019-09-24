@@ -55,12 +55,12 @@ import 최적화 | cmd(⌘) + alt(⌥) + O | ctrl + alt + O
 ### Run/Debug
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
-Run 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F10 | ctrl + shift + F10
+Run 현재 커서가 있는 클래스의 main(Run context configuration) | cmd(⌘) + shift + F10 | ctrl + shift + F10
 Run 마지막으로 Run한 main | shift + F10 | shift + F10
 Run 목록 | alt(⌥) + shift + F10 | alt + shift + F10
 Stop | cmd(⌘) + F2 | 모름
 Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | ctrl + shift + F9
-Debug 마지막으로 Run한 main | shift + F9 | shift + F9
+Debug 마지막으로 Run한 main(Debug context configuration) | shift + F9 | shift + F9
 Debug 목록 | alt(⌥) + shift + F9 | alt + shift + F9
 Step Over | F8 | F8
 Step Out | shift + F8 | shift + F8
