@@ -53,6 +53,7 @@ Find | cmd(⌘) + F | ctrl + F
 test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | cmd(⌘) + shift + T   | ctrl + shift + T 
 import 최적화 | cmd(⌘) + alt(⌥) + O | ctrl + alt + O
 전체 들여쓰기 재정렬 | cmd(⌘) + alt(⌥) + L | ctrl + alt + L
+메서드 형태 변화 | cmd(⌘) + F6 | 모름 
 
 ### Run/Debug
 설명       | macOS     |  Windows  
