@@ -30,8 +30,8 @@
 탭 닫기 | cmd(⌘) + F4 | ctrl + F4
 탭 이동 | ctrl(^) + → 혹은 ← | 모름
 Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + shift + F12 
-스플릿뷰 오른쪽 생성 | ctrl(^) + alt(⌥) | [ | 모름
-스플릿뷰 없애기 | ctrl(^) + alt(⌥) | ] | 모름
+스플릿뷰 오른쪽 생성 | ctrl(^) + alt(⌥) | ] | 모름
+스플릿뷰 없애기 | ctrl(^) + alt(⌥) | [ | 모름
 
 ### 코드 탐색
 설명       | macOS     |  Windows  
