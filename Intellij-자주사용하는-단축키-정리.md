@@ -85,7 +85,6 @@ Pull      |  cmd(⌘) + shift + P | 모름
 ### 인텔리J
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
-액션 활용	              | cmd(⌘) + shift + A  | ctrl + shift + A 
 Preferences | cmd(⌘) + , | ctrl + shift + S 
 reveal in Finder | cmd(⌘) + alt(⌥) + F12 | 모름
 Project Structure | cmd(⌘) + ;           | 모름
@@ -93,8 +92,13 @@ Java Class 생성 | ctrl + N | 모름
 New... | ctrl + alt(⌥) + N | 모름
 Generate | ctrl + enter | 모름
 
+### 탐색
+설명       | macOS     |  Windows  
+--------- | --------- | ---------
+액션 찾기	  | cmd(⌘) + shift + A  | ctrl + shift + A 
+클래스 찾기  | cmd(⌘) + N | ctrl + N
+
 ### 플러그인
 설명  | macOS | Windows | 플러그인
 --------- | --------- | --------- | ---------
 인텔리J 창 옮겨다니기 | cmd(⌘) + alt(⌥) + [ 혹은 ] | ctrl + alt + [ 혹은 ]  | Tab Shifter
-특정 문자열로 이동 | ctrl(^) + ; 후 원하는 문자열에 포함된 알파벳 | 동일 | Acejump
