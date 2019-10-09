@@ -9,7 +9,7 @@
 줄 맨 앞 맨 끝 이등 | cmd(⌘) + → 혹은 ← | home / end
 다음 메서드 | alt(⌥) + ↓ | alt + ↓
 이전 메서드 | alt(⌥) + ↑ | alt + ↑
-커서 문자열 이동 | shit + alt(⌥) + ↓ 혹은 ↑ | shit + alt + ↓ 혹은 ↑
+커서 문자열 이동 | shift + alt(⌥) + ↓ 혹은 ↑ | shift + alt + ↓ 혹은 ↑
 커서 시멘틱 문자열 이동 | shift + cmd(⌘) + ↓ 혹은 ↑ | 모름 
 문서 맨 위 이동   | fn + ↑ | 모름
 문서 맨 아래 이동 | fn + ↓ | 모름 
@@ -58,6 +58,7 @@ test 메서드 만들기(이미 존재하면 해당 메서드로 이동)	     | 
 import 최적화 | cmd(⌘) + alt(⌥) + O | ctrl + alt + O
 전체 들여쓰기 재정렬 | cmd(⌘) + alt(⌥) + L | ctrl + alt + L
 메서드 형태 변화 | cmd(⌘) + F6 | 모름 
+Rename | shift + F6 | shift + F6
 
 ### Run/Debug
 설명       | macOS     |  Windows  
