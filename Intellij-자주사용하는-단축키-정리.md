@@ -42,6 +42,8 @@ Method Hierarchy | cmd(⌘) + shift + H | ctrl + shift + H
 Find Usages | alt(⌥) + F7 | alt + F7
 Find and Replace | cmd(⌘) + R | ctrl + R
 Find | cmd(⌘) + F | ctrl + F
+선언부 이동 | cmd(⌘) + B | ctrl + B
+구현부 이동 | cmd(⌘) + alt(⌥) + B | ctrl + alt + B
 
 
 ### 리펙토링
