@@ -44,7 +44,8 @@ Find and Replace | cmd(⌘) + R | ctrl + R
 Find | cmd(⌘) + F | ctrl + F
 선언부 이동 | cmd(⌘) + B | ctrl + B
 구현부 이동 | cmd(⌘) + alt(⌥) + B | ctrl + alt + B
-
+이전 작업으로 이동 | cmd(⌘) + alt(⌥) + ← | ctrl + alt + ←
+기존 작업으로 이동 | cmd(⌘) + alt(⌥) + → | ctrl + alt + →
 
 ### 리펙토링
 설명       | macOS     |  Windows  
