@@ -19,9 +19,6 @@
 ### JS GraphQL
 * javascript 파일 syntax, error highlighting 등등 기능 제공
 
-### Properties to YAML Converter
-* .properties 파일에 우클릭으로 YAML 파일로 변환시켜주는 메뉴 생성 플러그인
-
 ### Acejump
 * ctrl + ; 를 통해서 특정 문자열로 이동시켜주는 플러그인
 
