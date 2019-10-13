@@ -57,7 +57,7 @@ Find | cmd(⌘) + F | ctrl + F
 ### 리펙토링
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
-리펙토링 메뉴	       | cmd(⌘) + alt(⌥) + shift + T     | ctrl + alt + shift + T 
+리펙토링 메뉴(Refactor This)	       | cmd(⌘) + alt(⌥) + shift + T     | ctrl + alt + shift + T 
 소스를 메서드로 추출	       | cmd(⌘) + alt(⌥) + M | ctrl + alt + M 
 소스를 변수로 추출          | cmd(⌘) + alt(⌥) + V | ctrl + alt + V 
 소스를 멤버변수(필드)로 추출  | cmd(⌘) + alt(⌥) + F | ctrl + alt + F 
@@ -74,7 +74,7 @@ Rename | shift + F6 | shift + F6
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
 Run 현재 커서가 있는 클래스의 main(Run context configuration) | cmd(⌘) + shift + F10 | ctrl + shift + F10
-Run 마지막으로 Run한 main | shift + F10 | shift + F10
+Run | shift + F10 | shift + F10
 Run 목록 | alt(⌥) + shift + F10 | alt + shift + F10
 Stop | cmd(⌘) + F2 | 모름
 Debug 현재 커서가 있는 클래스의 main | cmd(⌘) + shift + F9 | ctrl + shift + F9
@@ -98,9 +98,8 @@ Pull      |  cmd(⌘) + shift + P | 모름
 Preferences | cmd(⌘) + , | ctrl + shift + S 
 reveal in Finder | cmd(⌘) + alt(⌥) + F12 | 모름
 Project Structure | cmd(⌘) + ;           | 모름
-Java Class 생성 | ctrl + N | 모름
-New... | ctrl + alt(⌥) + N | 모름
 Generate | ctrl + enter | 모름
+프로젝트 열기(Open...) | cmd(⌘) + shift + O | 모름
 
 ### 탐색
 설명       | macOS     |  Windows  
