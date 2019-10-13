@@ -43,8 +43,8 @@ Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + s
 ### 코드 탐색
 설명       | macOS     |  Windows  
 --------- | --------- | ---------
-마지막 Edit 하던거로 돌아가기	| cmd(⌘) + shift + delete	| ctrl + shift + backspace 
-최근 수정한 파일 목록	| cmd(⌘) + E        | ctrl + E 
+마지막 Edit 하던거로 돌아가기(Last Edit Location)	| cmd(⌘) + shift + delete	| ctrl + shift + backspace 
+최근 수정한 파일 목록(Recent Files)	| cmd(⌘) + E        | ctrl + E 
 Method Hierarchy | cmd(⌘) + shift + H | ctrl + shift + H
 Find Usages | alt(⌥) + F7 | alt + F7
 Find and Replace | cmd(⌘) + R | ctrl + R
