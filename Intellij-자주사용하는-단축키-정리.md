@@ -25,19 +25,20 @@ Page Down(Page Down) | fn + ↓ | Page Down
 커서 라인 문장 지우기(Delete Line)	       	| cmd(⌘) + Y | ctrl + Y
 커서 밑으로 라인 만들기(Start New Line)	        | shift + enter | shift + enter
 선택영역 대소문자변경(Toggle Case) | cmd(⌘) + shift + U | ctrl + shift + U
-여러번 ctrl+c 후 붙여넣기 선택 | cmd(⌘) + shift + V | ctrl + shift + V
-/**/ 주석 | cmd(⌘) + shift + / | ctrl + shift + /
-해당 라인으로 이동 | cmd(⌘) + G | ctrl + G
+여러번 ctrl+c 후 붙여넣기 선택(Paste from Histroy...) | cmd(⌘) + shift + V | ctrl + shift + V
+/**/ 주석(Comment with Block Comment) | cmd(⌘) + shift + / | ctrl + shift + /
+해당 라인으로 이동(Line/Column...) | cmd(⌘) + G | ctrl + G
 되돌리기 | cmd(⌘) + Z | ctrl + Z
 
 ### 윈도우
 설명       |   macOS   |  Windows
 --------- | --------- | ---------
-탭 닫기 | cmd(⌘) + F4 | ctrl + F4
-탭 이동 | ctrl(^) + → 혹은 ← | 모름
+탭 닫기(Editor Tabs - Close) | cmd(⌘) + F4 | ctrl + F4
+다음 탭으로 이동(Select Next Tab) | ctrl(^) + →  | 모름
+이전 탭으로 이동(Select Previous Tab) | ctrl(^) + ← | 모름
 Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + shift + F12 
-스플릿뷰 오른쪽 생성 | ctrl(^) + alt(⌥) | ] | 모름
-스플릿뷰 없애기 | ctrl(^) + alt(⌥) | [ | 모름
+스플릿뷰 오른쪽 생성(Split Vertically) | ctrl(^) + alt(⌥) | ] | 모름
+스플릿뷰 모두 없애기(Unsplit All) | ctrl(^) + alt(⌥) | [ | 모름
 
 ### 코드 탐색
 설명       | macOS     |  Windows  
