@@ -5,20 +5,26 @@
 ### 커서 
 설명       |   macOS   |  Windows
 --------- | --------- | ---------
-단어 사이로 커서 움직이기 | alt(⌥) + → 혹은 ← | ctrl + → 혹은 ←
-줄 맨 앞 맨 끝 이등 | cmd(⌘) + → 혹은 ← | home / end
-다음 메서드 | alt(⌥) + ↓ | alt + ↓
-이전 메서드 | alt(⌥) + ↑ | alt + ↑
-커서 문자열 이동 | shift + alt(⌥) + ↓ 혹은 ↑ | shift + alt + ↓ 혹은 ↑
-커서 블록단위 문자열 이동 | shift + cmd(⌘) + ↓ 혹은 ↑ | 모름 
-문서 맨 위 이동   | fn + ↑ | 모름
-문서 맨 아래 이동 | fn + ↓ | 모름 
-단어 선택 늘리기  | cmd(⌘) + W | ctrl + W 
-단어 선택 줄이기	| cmd(⌘) + shift + W | ctrl + shift + W 
-커서 라인 문장 복사하기	       	| cmd(⌘) + D | ctrl + D
-커서 라인 문장 지우기	       	| cmd(⌘) + Y | ctrl + Y
-커서 밑으로 라인 만들기	        | shift + enter | shift + enter
-선택영역 대소문자변경 | cmd(⌘) + shift + U | ctrl + shift + U
+다음 단어로 커서 이동(Move Caret to Next Word) | alt(⌥) + → | ctrl + → 
+이전 단어로 커서 이동(Move Caret to Previous Word) | alt(⌥) + ← | ctrl + ←
+라인 시작으로 커서 이등(Move Caret to Line Start) | cmd(⌘) + ← | home
+라인 끝으로 이등(Move Caret to Line End) | cmd(⌘) + → | end
+다음 메서드(Next Method) | alt(⌥) + ↓ | alt + ↓
+이전 메서드(Previous Method) | alt(⌥) + ↑ | alt + ↑
+선택 라인 아래로 이동(Move Line Down) | shift + alt(⌥) + ↓ | shift + alt + ↓
+선택 라인 위로 이동(Move Line Down) | shift + alt(⌥) + ↑ | shift + alt + ↑
+선택 라인 블록단위 문자열 아래로 이동(Move Statement Down) | shift + cmd(⌘) + ↓ | 모름 
+선택 라인 블록단위 문자열 위로 이동(Move Statement Down) | shift + cmd(⌘) + ↑ | 모름 
+Page Up(Page Up)   | fn + ↑ | Page Up
+Page Down(Page Down) | fn + ↓ | Page Down
+맨 위로 커서 올리기(Move Caret to Text Start) | Home | Home
+맨 아래로 커서 내리기(Move Caret to Text End | End | End
+단어 선택 늘리기(Extend Selection)  | cmd(⌘) + W | ctrl + W 
+단어 선택 줄이기(Shrink Selection)	| cmd(⌘) + shift + W | ctrl + shift + W 
+커서 라인 문장 복사하기(Duplicate Line or Selection)	       	| cmd(⌘) + D | ctrl + D
+커서 라인 문장 지우기(Delete Line)	       	| cmd(⌘) + Y | ctrl + Y
+커서 밑으로 라인 만들기(Start New Line)	        | shift + enter | shift + enter
+선택영역 대소문자변경(Toggle Case) | cmd(⌘) + shift + U | ctrl + shift + U
 여러번 ctrl+c 후 붙여넣기 선택 | cmd(⌘) + shift + V | ctrl + shift + V
 /**/ 주석 | cmd(⌘) + shift + / | ctrl + shift + /
 해당 라인으로 이동 | cmd(⌘) + G | ctrl + G
