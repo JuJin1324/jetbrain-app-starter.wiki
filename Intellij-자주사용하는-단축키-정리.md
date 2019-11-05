@@ -49,6 +49,7 @@ Method Hierarchy | cmd(⌘) + shift + H | ctrl + shift + H
 Find Usages | alt(⌥) + F7 | alt + F7
 Find and Replace | cmd(⌘) + R | ctrl + R
 Find | cmd(⌘) + F | ctrl + F
+Find in path | cmd(⌘) + shift + F 또는 ctrl(^) + shift + F | ctrl + shift + F
 선언부 이동 | cmd(⌘) + B | ctrl + B
 구현부 이동 | cmd(⌘) + alt(⌥) + B | ctrl + alt + B
 이전 작업으로 이동 | cmd(⌘) + alt(⌥) + ← | ctrl + alt + ←
