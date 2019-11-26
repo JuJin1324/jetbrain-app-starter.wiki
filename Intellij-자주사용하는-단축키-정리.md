@@ -111,4 +111,5 @@ Generate | ctrl + enter | 모름
 ### 플러그인
 설명  | macOS | Windows | 플러그인
 --------- | --------- | --------- | ---------
-인텔리J 창 옮겨다니기 | cmd(⌘) + alt(⌥) + [ 혹은 ] | ctrl + alt + [ 혹은 ]  | Tab Shifter
+화면 vertical 분할 | cmd(⌘) + alt(⌥) + [ 혹은 ] | ctrl + alt + [ 혹은 ]  | Tab Shifter
+분할 화면 사이 커서 넘어다니기 | cmd(⌘) + alt(⌥) + shift + [ 혹은 ]
