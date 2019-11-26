@@ -107,6 +107,7 @@ Generate | ctrl + enter | 모름
 --------- | --------- | ---------
 액션 찾기	  | cmd(⌘) + shift + A  | ctrl + shift + A 
 클래스 찾기  | cmd(⌘) + N | ctrl + N
+현재 편집중인 파일을 프로젝트 탭에서 보기 | alt(⌥) + F1
 
 ### 플러그인
 설명  | macOS | Windows | 플러그인
