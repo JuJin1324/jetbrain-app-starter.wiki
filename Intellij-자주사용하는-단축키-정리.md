@@ -39,6 +39,8 @@ Page Down(Page Down) | fn + ↓ | Page Down
 Edit 화면만 나오고 나머지 숨기기 | cmd(⌘) + shift + F12	| ctrl + shift + F12 
 스플릿뷰 오른쪽 생성(Split Vertically) | ctrl(^) + alt(⌥) | ] | 모름
 스플릿뷰 모두 없애기(Unsplit All) | ctrl(^) + alt(⌥) | [ | 모름
+윈도우 오른쪽으로 줄이기/늘리기 Stretch to Right | cmd(⌘) + shift + → | 모름
+윈도우 왼쪽으로 줄이기/늘리기 Stretch to Right | cmd(⌘) + shift + ← | 모름
 
 ### 코드 탐색
 설명       | macOS     |  Windows  
